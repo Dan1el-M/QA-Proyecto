@@ -1,0 +1,22 @@
+C:/Ruby40-x64/lib/ruby/gems/4.0.0/gems/actionpack-7.1.6/lib/action_controller/metal/rendering.rb:207: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+C:/Ruby40-x64/lib/ruby/gems/4.0.0/gems/actionpack-7.1.6/lib/action_dispatch/testing/assertion_response.rb:39: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+C:/Ruby40-x64/lib/ruby/gems/4.0.0/gems/actionpack-7.1.6/lib/action_dispatch/testing/assertion_response.rb:39: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+Run options: --seed 4187
+
+# Running:
+
+..F
+
+Failure:
+QaIntegrationTest#test_INT_003 [test/integration/qa_integration_test.rb:23]:
+Expected: [3, 2, 0, 2]
+  Actual: [6, 4, 0, 4]
+
+bin/rails test test/integration/qa_integration_test.rb:19
+
+......
+
+Finished in 9.273847s, 0.9705 runs/s, 3.4506 assertions/s.
+9 runs, 32 assertions, 1 failures, 0 errors, 0 skips
+Coverage report generated for Integration Tests to C:/Users/gambo/Desktop/(6) Semestre 2-2026/Aseguramiento de la Calidad del Software/Proyecto/QA-Proyecto/Entregables/qa/reports/runs/20261128T221748104490-0600/coverage-integration.
+Line Coverage: 35.57% (471 / 1324)

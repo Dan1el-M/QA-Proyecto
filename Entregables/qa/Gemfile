@@ -1,5 +1,6 @@
 # Isolated QA bundle. Production Gemfile and lock remain unchanged.
 eval_gemfile File.expand_path('../../Gemfile', __dir__)
+gem "json", "2.18.0"
 group :test do
   gem 'minitest', '~> 5.25'
   gem 'simplecov', '~> 0.22'

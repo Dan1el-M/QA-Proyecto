@@ -1,0 +1,261 @@
+Download ruby-advisory-db ...
+Cloning into 'C:/Users/gambo/.local/share/ruby-advisory-db'...
+Updating files:  38% (622/1602)Updating files:  39% (625/1602)Updating files:  40% (641/1602)Updating files:  41% (657/1602)Updating files:  42% (673/1602)Updating files:  43% (689/1602)Updating files:  44% (705/1602)Updating files:  45% (721/1602)Updating files:  46% (737/1602)Updating files:  47% (753/1602)Updating files:  48% (769/1602)Updating files:  49% (785/1602)Updating files:  50% (801/1602)Updating files:  51% (818/1602)Updating files:  52% (834/1602)Updating files:  53% (850/1602)Updating files:  54% (866/1602)Updating files:  55% (882/1602)Updating files:  56% (898/1602)Updating files:  57% (914/1602)Updating files:  58% (930/1602)Updating files:  59% (946/1602)Updating files:  60% (962/1602)Updating files:  61% (978/1602)Updating files:  62% (994/1602)Updating files:  63% (1010/1602)Updating files:  64% (1026/1602)Updating files:  65% (1042/1602)Updating files:  66% (1058/1602)Updating files:  67% (1074/1602)Updating files:  68% (1090/1602)Updating files:  69% (1106/1602)Updating files:  70% (1122/1602)Updating files:  71% (1138/1602)Updating files:  72% (1154/1602)Updating files:  73% (1170/1602)Updating files:  74% (1186/1602)Updating files:  75% (1202/1602)Updating files:  76% (1218/1602)Updating files:  77% (1234/1602)Updating files:  78% (1250/1602)Updating files:  79% (1266/1602)Updating files:  80% (1282/1602)Updating files:  81% (1298/1602)Updating files:  82% (1314/1602)Updating files:  83% (1330/1602)Updating files:  84% (1346/1602)Updating files:  85% (1362/1602)Updating files:  86% (1378/1602)Updating files:  87% (1394/1602)Updating files:  87% (1407/1602)Updating files:  88% (1410/1602)Updating files:  89% (1426/1602)Updating files:  90% (1442/1602)Updating files:  91% (1458/1602)Updating files:  92% (1474/1602)Updating files:  93% (1490/1602)Updating files:  94% (1506/1602)Updating files:  95% (1522/1602)Updating files:  96% (1538/1602)Updating files:  97% (1554/1602)Updating files:  98% (1570/1602)Updating files:  99% (1586/1602)Updating files: 100% (1602/1602)Updating files: 100% (1602/1602), done.
+ruby-advisory-db:
+  advisories:	1411 advisories
+  last updated:	2026-11-22 09:40:03 -0500
+  commit:	c87703e7f2c64f8745ce032711308a17d10cda55
+Name: actionmailbox
+Version: 7.1.6
+GHSA: GHSA-5957-c7qm-m469
+Criticality: Low
+URL: https://github.com/rails/rails/security/advisories/GHSA-5957-c7qm-m469
+Title: Possible signature replay in Action Mailbox Mailgun ingress
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-2586-8ghr-69fj
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-2586-8ghr-69fj
+Title: Possible restoration of destroyed sessions in Action Dispatch CacheStore
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-gmj8-hvj3-49mw
+Criticality: Low
+URL: https://github.com/rails/rails/security/advisories/GHSA-gmj8-hvj3-49mw
+Title: Missing SameSite attribute on session cookies from Action Pack session stores
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-r9jg-fmfx-2gv6
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-r9jg-fmfx-2gv6
+Title: Possible cache poisoning in Action Pack content negotiation
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-rwvh-fw6r-pwvp
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-rwvh-fw6r-pwvp
+Title: Possible DoS vulnerability in Action Controller Live streaming
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-wm3x-v3qw-4jh3
+Criticality: High
+URL: https://github.com/rails/rails/security/advisories/GHSA-wm3x-v3qw-4jh3
+Title: Possible Strong Parameters bypass in Parameters#each_key in Action Pack
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionpack
+Version: 7.1.6
+GHSA: GHSA-x6mj-8jx9-qhqv
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-x6mj-8jx9-qhqv
+Title: Possible sensitive session information leak in Active Storage proxy mode
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionview
+Version: 7.1.6
+CVE: CVE-2026-33168
+GHSA: GHSA-v55j-83pf-r9cq
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-v55j-83pf-r9cq
+Title: Rails has a possible XSS vulnerability in its Action View tag helpers
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: actionview
+Version: 7.1.6
+GHSA: GHSA-2p2f-4rq4-gjwc
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-2p2f-4rq4-gjwc
+Title: Possible XSS vulnerability in Action View text helpers
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionview
+Version: 7.1.6
+GHSA: GHSA-68p9-83h6-5wpj
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-68p9-83h6-5wpj
+Title: Possible XSS vulnerability in Action View tag helpers
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionview
+Version: 7.1.6
+GHSA: GHSA-rq8q-p985-fjq7
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-rq8q-p985-fjq7
+Title: Possible XSS vulnerability in Action View strip_tags
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: actionview
+Version: 7.1.6
+GHSA: GHSA-v6rj-xm57-3p59
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-v6rj-xm57-3p59
+Title: Possible XSS vulnerability in Action View highlight helper
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-33173
+GHSA: GHSA-qcfx-2mfw-w4cg
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-qcfx-2mfw-w4cg
+Title: Rails Active Storage has possible content type bypass via metadata in direct uploads
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-33174
+GHSA: GHSA-r46p-8f7g-vvvg
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-r46p-8f7g-vvvg
+Title: Rails Active Storage has a possible DoS vulnerability when in proxy mode via Range requests
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-33195
+GHSA: GHSA-9xrj-h377-fr87
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-9xrj-h377-fr87
+Title: Rails Active Storage has possible Path Traversal in DiskService
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-33202
+GHSA: GHSA-73f9-jhhh-hr5m
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-73f9-jhhh-hr5m
+Title: Rails Active Storage has possible glob injection in its DiskService
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-33658
+GHSA: GHSA-p9fm-f462-ggrg
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-p9fm-f462-ggrg
+Title: Rails Active Storage has a possible DoS vulnerability in proxy mode via multi-range requests
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-66066
+GHSA: GHSA-xr9x-r78c-5hrm
+Criticality: Unknown
+URL: https://www.cve.org/CVERecord/SearchResults?query=CVE-2026-66066
+Title: Possible arbitrary file read and remote code execution in Active Storage variant processing
+Solution: update to '~> 7.2.3, >= 7.2.3.2', '~> 8.0.5, >= 8.0.5.1', '>= 8.1.3.1'
+
+Name: activestorage
+Version: 7.1.6
+GHSA: GHSA-3f4q-8x5m-76v8
+Criticality: Low
+URL: https://github.com/rails/rails/security/advisories/GHSA-3f4q-8x5m-76v8
+Title: Possible local file disclosure in Active Storage video previews and analysis
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+GHSA: GHSA-3w93-6hmw-whh4
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-3w93-6hmw-whh4
+Title: Unsigned Content-Type in Active Storage GCS direct uploads with cache_control
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+CVE: CVE-2026-122006
+GHSA: GHSA-f3w6-w445-fwh9
+Criticality: Critical
+URL: https://github.com/rails/rails/security/advisories/GHSA-f3w6-w445-fwh9
+Title: Possible arbitrary file write and read in Active Storage image analysis
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+GHSA: GHSA-hfr4-8rjc-97m2
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-hfr4-8rjc-97m2
+Title: Possible circumvention of file size limits in Active Storage direct uploads to Google Cloud Storage
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+GHSA: GHSA-p2pm-g2h6-7j5j
+Criticality: Medium
+URL: https://github.com/rails/rails/security/advisories/GHSA-p2pm-g2h6-7j5j
+Title: Possible DoS vulnerability in Active Storage filename handling
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activestorage
+Version: 7.1.6
+GHSA: GHSA-v924-7rp8-4mxh
+Criticality: High
+URL: https://github.com/rails/rails/security/advisories/GHSA-v924-7rp8-4mxh
+Title: Possible arbitrary file read and remote code execution in Active Storage video previews, analysis and image processing
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: activesupport
+Version: 7.1.6
+CVE: CVE-2026-33169
+GHSA: GHSA-cg4j-q9v8-6v38
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-cg4j-q9v8-6v38
+Title: Rails Active Support has a possible ReDoS vulnerability in number_to_delimited
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activesupport
+Version: 7.1.6
+CVE: CVE-2026-33170
+GHSA: GHSA-89vf-4333-qx8v
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-89vf-4333-qx8v
+Title: Rails Active Support has a possible XSS vulnerability in SafeBuffer#%
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activesupport
+Version: 7.1.6
+CVE: CVE-2026-33176
+GHSA: GHSA-2j26-frm8-cmj9
+Criticality: Unknown
+URL: https://github.com/rails/rails/security/advisories/GHSA-2j26-frm8-cmj9
+Title: Rails Active Support has a possible DoS vulnerability in its number helpers
+Solution: update to '~> 7.2.3, >= 7.2.3.1', '~> 8.0.4, >= 8.0.4.1', '>= 8.1.2.1'
+
+Name: activesupport
+Version: 7.1.6
+GHSA: GHSA-8474-xrp6-wh69
+Criticality: High
+URL: https://github.com/rails/rails/security/advisories/GHSA-8474-xrp6-wh69
+Title: Possible DoS vulnerability in Active Support safe_constantize
+Solution: update to '~> 8.0.5, >= 8.0.5.2', '>= 8.1.4.1'
+
+Name: json
+Version: 2.18.0
+CVE: CVE-2026-33210
+GHSA: GHSA-3m6g-2423-7cp3
+Criticality: Unknown
+URL: https://github.com/ruby/json/security/advisories/GHSA-3m6g-2423-7cp3
+Title: Ruby JSON has a format string injection vulnerability
+Solution: update to '~> 2.15.2.1', '~> 2.17.1.2', '>= 2.19.2'
+
+Name: json
+Version: 2.18.0
+CVE: CVE-2026-54696
+GHSA: GHSA-x2f5-4prf-w687
+Criticality: Low
+URL: https://nvd.nist.gov/vuln/detail/CVE-2026-54696
+Title: JSON generator heap buffer overflow when streaming to an IO
+Solution: update to '>= 2.19.9'
+
+Vulnerabilities found!

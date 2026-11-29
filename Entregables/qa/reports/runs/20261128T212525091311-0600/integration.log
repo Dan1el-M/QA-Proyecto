@@ -1,0 +1,94 @@
+Run options: --seed 47747
+
+# Running:
+
+E
+
+Error:
+QaIntegrationTest#test_INT_003:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:4:in 'QaIntegrationTest#pair'
+    test/integration/qa_integration_test.rb:20:in 'QaIntegrationTest#test_INT_003'
+
+bin/rails test test/integration/qa_integration_test.rb:19
+
+E
+
+Error:
+QaIntegrationTest#test_INT_009:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:70:in 'QaIntegrationTest#test_INT_009'
+
+bin/rails test test/integration/qa_integration_test.rb:69
+
+E
+
+Error:
+QaIntegrationTest#test_INT_001:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:4:in 'QaIntegrationTest#pair'
+    test/integration/qa_integration_test.rb:8:in 'QaIntegrationTest#test_INT_001'
+
+bin/rails test test/integration/qa_integration_test.rb:7
+
+E
+
+Error:
+QaIntegrationTest#test_INT_008:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:59:in 'QaIntegrationTest#test_INT_008'
+
+bin/rails test test/integration/qa_integration_test.rb:58
+
+E
+
+Error:
+QaIntegrationTest#test_INT_002:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:4:in 'QaIntegrationTest#pair'
+    test/integration/qa_integration_test.rb:15:in 'QaIntegrationTest#test_INT_002'
+
+bin/rails test test/integration/qa_integration_test.rb:14
+
+E
+
+Error:
+QaIntegrationTest#test_INT_006:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:43:in 'QaIntegrationTest#test_INT_006'
+
+bin/rails test test/integration/qa_integration_test.rb:42
+
+E
+
+Error:
+QaIntegrationTest#test_INT_005:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:34:in 'QaIntegrationTest#test_INT_005'
+
+bin/rails test test/integration/qa_integration_test.rb:33
+
+E
+
+Error:
+QaIntegrationTest#test_INT_004:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:26:in 'QaIntegrationTest#test_INT_004'
+
+bin/rails test test/integration/qa_integration_test.rb:25
+
+E
+
+Error:
+QaIntegrationTest#test_INT_007:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_integration_test.rb:51:in 'QaIntegrationTest#test_INT_007'
+
+bin/rails test test/integration/qa_integration_test.rb:50
+
+
+
+Finished in 1.006064s, 8.9458 runs/s, 0.0000 assertions/s.
+9 runs, 0 assertions, 0 failures, 9 errors, 0 skips
+Coverage report generated for Integration Tests to C:/Users/gambo/Desktop/(6) Semestre 2-2026/Aseguramiento de la Calidad del Software/Proyecto/QA-Proyecto/Entregables/qa/reports/runs/20261128T212525091311-0600/coverage-integration.
+Line Coverage: 3.72% (67 / 1803)
