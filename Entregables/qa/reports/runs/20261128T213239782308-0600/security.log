@@ -1,0 +1,68 @@
+Run options: --seed 4861
+
+# Running:
+
+E
+
+Error:
+QaSecurityTest#test_SEG_006:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:4:in 'QaSecurityTest#base'
+    test/integration/qa_security_test.rb:53:in 'QaSecurityTest#test_SEG_006'
+
+bin/rails test test/integration/qa_security_test.rb:52
+
+E
+
+Error:
+QaSecurityTest#test_SEG_005:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:4:in 'QaSecurityTest#base'
+    test/integration/qa_security_test.rb:46:in 'QaSecurityTest#test_SEG_005'
+
+bin/rails test test/integration/qa_security_test.rb:45
+
+E
+
+Error:
+QaSecurityTest#test_SEG_004:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:30:in 'QaSecurityTest#test_SEG_004'
+
+bin/rails test test/integration/qa_security_test.rb:29
+
+E
+
+Error:
+QaSecurityTest#test_SEG_001:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:4:in 'QaSecurityTest#base'
+    test/integration/qa_security_test.rb:8:in 'QaSecurityTest#test_SEG_001'
+
+bin/rails test test/integration/qa_security_test.rb:7
+
+E
+
+Error:
+QaSecurityTest#test_SEG_002:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:4:in 'QaSecurityTest#base'
+    test/integration/qa_security_test.rb:16:in 'QaSecurityTest#test_SEG_002'
+
+bin/rails test test/integration/qa_security_test.rb:15
+
+E
+
+Error:
+QaSecurityTest#test_SEG_003:
+ActiveRecord::RecordInvalid: Validation failed: Nombre has already been taken
+    test/integration/qa_security_test.rb:24:in 'QaSecurityTest#test_SEG_003'
+
+bin/rails test test/integration/qa_security_test.rb:23
+
+
+
+Finished in 0.847522s, 7.0795 runs/s, 0.0000 assertions/s.
+6 runs, 0 assertions, 0 failures, 6 errors, 0 skips
+Coverage report generated for Integration Tests to C:/Users/gambo/Desktop/(6) Semestre 2-2026/Aseguramiento de la Calidad del Software/Proyecto/QA-Proyecto/Entregables/qa/reports/runs/20261128T213239782308-0600/coverage-security.
+Line Coverage: 3.72% (67 / 1803)

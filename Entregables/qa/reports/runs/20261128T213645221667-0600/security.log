@@ -1,0 +1,34 @@
+Run options: --seed 28649
+
+# Running:
+
+..F
+
+Failure:
+QaSecurityTest#test_SEG_006 [test/integration/qa_security_test.rb:56]:
+--- expected
++++ actual
+@@ -1 +1 @@
+-{"estado" => "programado", "goles_local" => nil, "goles_visitante" => nil}
++{"estado" => "finalizado", "goles_local" => 0, "goles_visitante" => 1}
+
+
+bin/rails test test/integration/qa_security_test.rb:52
+
+C:/Ruby40-x64/lib/ruby/gems/4.0.0/gems/actionpack-7.1.6/lib/action_dispatch/middleware/exception_wrapper.rb:174: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+C:/Ruby40-x64/lib/ruby/gems/4.0.0/gems/actionpack-7.1.6/lib/action_dispatch/middleware/exception_wrapper.rb:174: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+..F
+
+Failure:
+QaSecurityTest#test_SEG_003 [test/integration/qa_security_test.rb:26]:
+Criterio derivado: requiere ratificar política de acceso.
+Expected [401, 403] to include 302.
+
+bin/rails test test/integration/qa_security_test.rb:23
+
+
+
+Finished in 3.864925s, 1.5524 runs/s, 5.1747 assertions/s.
+6 runs, 20 assertions, 2 failures, 0 errors, 0 skips
+Coverage report generated for Integration Tests to C:/Users/gambo/Desktop/(6) Semestre 2-2026/Aseguramiento de la Calidad del Software/Proyecto/QA-Proyecto/Entregables/qa/reports/runs/20261128T213645221667-0600/coverage-security.
+Line Coverage: 20.8% (306 / 1471)

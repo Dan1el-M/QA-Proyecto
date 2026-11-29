@@ -57,7 +57,14 @@ test('E2E-008 Guardar eliminatoria y generar octavos',async function test_E2E_00
   const locals=page.locator('input[data-gol-local]:enabled');const visitors=page.locator('input[data-gol-visitante]:enabled');
   const count=await locals.count();expect(count).toBe(16);
   for(let i=0;i<count;i++){await locals.nth(i).fill('2');await visitors.nth(i).fill('1');}
-  await page.getByRole('button',{name:/Guardar|Actualizar/}).first().click();
+  const form = page.locator(
+  'form[action="/eliminacion_directa/fase_eliminatoria/actualizar_resultados"]'
+  );
+  await expect(form).toHaveCount(1);
+
+  const submit = form.locator('[type="submit"]:visible');
+  await expect(submit).toHaveCount(1);
+  await submit.click();
   await expect(page.locator('body')).not.toContainText(/NoMethodError|Internal Server Error|undefined method/);
   await expect(page.locator('body')).toContainText(/generados automáticamente|generados automaticamente/i);
 });

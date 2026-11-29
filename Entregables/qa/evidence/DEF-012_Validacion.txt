@@ -1,0 +1,6 @@
+Caso: DEF-012
+Ambiente: test
+Archivo: sintetico temporal
+Contenido sensible utilizado: NO
+Lectura fuera del directorio de imagenes: SI
+Resultado: CONFIRMADO A NIVEL DEL HELPER
