@@ -1,0 +1,3 @@
+
+# Preserve frozen QA design bytes
+/qa/data/design.json -text
